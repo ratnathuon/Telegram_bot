@@ -4,7 +4,7 @@ from telegram import Update, ReplyKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, filters, ContextTypes
 
 # Replace with your actual token
-TOKEN = '8704916728:AAH51eDRcT4aPc39BmlfbGEXMD4MnTdmzjQ' 
+TOKEN = os.getenv('BOT_TOKEN')
 
 # Simple button layout
 keyboard = [['/start', '/help']]
